@@ -1,12 +1,12 @@
 {
  "accepted": [
   {
-   "fingerprint": "ed761678d8eeaa8c",
+   "fingerprint": "6645ed2d727a1d4c",
    "reason": "`base64ToUint8Array` helper of a shared library (byte-identical in 13 store plugins).",
    "owner": "claudinator2000",
-   "review_by": "2027-05-02",
+   "review_by": "2027-06-06",
    "rule": "obf-decode-into-call",
-   "where": "crawler-backend/index.js:1249"
+   "where": "crawler-backend/index.js:1242"
   }
  ]
 }
