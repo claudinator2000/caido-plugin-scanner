@@ -1,0 +1,36 @@
+{
+ "accepted": [
+  {
+   "fingerprint": "6c043f374be0cfad",
+   "reason": "Parser for quoted tag arguments turns `\\xNN` escapes into characters; the result is an argument of a text encoder, never code or a URL.",
+   "owner": "claudinator2000",
+   "review_by": "2027-06-18",
+   "rule": "obf-decode-into-call",
+   "where": "backend/index.js:120"
+  },
+  {
+   "fingerprint": "43244f257cd53b8b",
+   "reason": "Output text of the `eval_fromcharcode` encoder: builds the string `eval(String.fromCharCode(...))` as a payload for the user's request; the plugin never evaluates it.",
+   "owner": "claudinator2000",
+   "review_by": "2027-06-18",
+   "rule": "threat-runtime-obfuscation-dynamic-eval",
+   "where": "backend/index.js:2572"
+  },
+  {
+   "fingerprint": "890738f7efbbb84d",
+   "reason": "Parser for quoted tag arguments turns `\\xNN` escapes into characters; the result is an argument of a text encoder, never code or a URL.",
+   "owner": "claudinator2000",
+   "review_by": "2027-06-18",
+   "rule": "obf-decode-into-call",
+   "where": "frontend/index.js:11141"
+  },
+  {
+   "fingerprint": "cb2110eeb494e696",
+   "reason": "Output text of the `eval_fromcharcode` encoder: builds the string `eval(String.fromCharCode(...))` as a payload for the user's request; the plugin never evaluates it.",
+   "owner": "claudinator2000",
+   "review_by": "2027-06-18",
+   "rule": "threat-runtime-obfuscation-base64exec",
+   "where": "frontend/index.js:12839"
+  }
+ ]
+}
