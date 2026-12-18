@@ -1,20 +1,20 @@
 {
  "accepted": [
   {
-   "fingerprint": "ed85412fd2a65540",
+   "fingerprint": "b88536d818a6dff1",
    "reason": "Base64url decoding of JWT parts, the purpose of the plugin.",
    "owner": "claudinator2000",
-   "review_by": "2027-05-02",
+   "review_by": "2027-06-06",
    "rule": "obf-decode-into-call",
-   "where": "frontend/index.js:29003"
+   "where": "frontend/index.js:29248"
   },
   {
-   "fingerprint": "744e22dff6f6cb1d",
+   "fingerprint": "2e6a30db73ad6d04",
    "reason": "Base64url decoding of JWT parts, the purpose of the plugin.",
    "owner": "claudinator2000",
-   "review_by": "2027-05-02",
+   "review_by": "2027-06-06",
    "rule": "obf-decode-into-call",
-   "where": "frontend/index.js:29008"
+   "where": "frontend/index.js:29253"
   }
  ]
 }

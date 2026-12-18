@@ -9,12 +9,12 @@
    "where": "backend/index.js:1252"
   },
   {
-   "fingerprint": "e0809f5b5f19ef38",
+   "fingerprint": "85617cc9a867e790",
    "reason": "Decodes gzip/Base64 exports of the plugin's own schema data.",
    "owner": "claudinator2000",
-   "review_by": "2027-05-02",
+   "review_by": "2027-06-06",
    "rule": "obf-decode-into-call",
-   "where": "frontend/index.js:33620"
+   "where": "frontend/index.js:33719"
   }
  ]
 }

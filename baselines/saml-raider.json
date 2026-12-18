@@ -25,12 +25,12 @@
    "where": "backend/index.js:855"
   },
   {
-   "fingerprint": "982550b674baaaee",
+   "fingerprint": "bb466b62c6291c86",
    "reason": "`/etc/passwd` as a test payload, sample text or WAF pattern of the pentest plugin; no file access.",
    "owner": "claudinator2000",
-   "review_by": "2027-05-02",
+   "review_by": "2027-06-06",
    "rule": "threat-filesystem-read",
-   "where": "frontend/index.js:11607"
+   "where": "frontend/index.js:11434"
   },
   {
    "fingerprint": "29e41dff7c19c64a",
