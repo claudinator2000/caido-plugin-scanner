@@ -1,0 +1,36 @@
+{
+ "accepted": [
+  {
+   "fingerprint": "a75ccfd2b2d638b7",
+   "reason": "`dechunk` decodes HTTP chunked transfer encoding of the selected request/response for the rendered image: reads the hex chunk size and copies bytes; the result is display data, never code or a URL.",
+   "owner": "claudinator2000",
+   "review_by": "2027-06-18",
+   "rule": "obf-decode-into-call",
+   "where": "backend/index.js:430"
+  },
+  {
+   "fingerprint": "e4630ba06ecf8d9f",
+   "reason": "`dechunk` decodes HTTP chunked transfer encoding of the selected request/response for the rendered image: reads the hex chunk size and copies bytes; the result is display data, never code or a URL.",
+   "owner": "claudinator2000",
+   "review_by": "2027-06-18",
+   "rule": "obf-decode-into-call",
+   "where": "backend/index.js:430"
+  },
+  {
+   "fingerprint": "8e8de1bbc1369e36",
+   "reason": "`dechunk` decodes HTTP chunked transfer encoding of the selected request/response for the rendered image: reads the hex chunk size and copies bytes; the result is display data, never code or a URL.",
+   "owner": "claudinator2000",
+   "review_by": "2027-06-18",
+   "rule": "obf-decode-into-call",
+   "where": "backend/index.js:432"
+  },
+  {
+   "fingerprint": "69ccae6c8d356885",
+   "reason": "`dechunk` decodes HTTP chunked transfer encoding of the selected request/response for the rendered image: reads the hex chunk size and copies bytes; the result is display data, never code or a URL.",
+   "owner": "claudinator2000",
+   "review_by": "2027-06-18",
+   "rule": "obf-decode-into-call",
+   "where": "backend/index.js:436"
+  }
+ ]
+}

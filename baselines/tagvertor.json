@@ -17,7 +17,7 @@
    "where": "backend/index.js:2572"
   },
   {
-   "fingerprint": "890738f7efbbb84d",
+   "fingerprint": "aaf10e6c7aec9951",
    "reason": "Parser for quoted tag arguments turns `\\xNN` escapes into characters; the result is an argument of a text encoder, never code or a URL.",
    "owner": "claudinator2000",
    "review_by": "2027-06-18",
@@ -25,7 +25,7 @@
    "where": "frontend/index.js:11141"
   },
   {
-   "fingerprint": "cb2110eeb494e696",
+   "fingerprint": "a9b7bfc24bfd9c24",
    "reason": "Output text of the `eval_fromcharcode` encoder: builds the string `eval(String.fromCharCode(...))` as a payload for the user's request; the plugin never evaluates it.",
    "owner": "claudinator2000",
    "review_by": "2027-06-18",

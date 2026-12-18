@@ -1,10 +1,10 @@
 {
  "accepted": [
   {
-   "fingerprint": "71ebb43f34581801",
+   "fingerprint": "3a9cca4735743bf6",
    "reason": "`base64ToUint8Array` helper of a shared library (byte-identical in 13 store plugins).",
    "owner": "claudinator2000",
-   "review_by": "2027-06-06",
+   "review_by": "2027-06-18",
    "rule": "obf-decode-into-call",
    "where": "backend/index.js:1349"
   }
