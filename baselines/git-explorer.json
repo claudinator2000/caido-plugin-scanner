@@ -1,0 +1,93 @@
+{
+ "accepted": [
+  {
+   "fingerprint": "8e4f21ebaa2797d7",
+   "reason": "Bytes-to-string conversion of the bundled Buffer polyfill (`asciiSlice`/`latin1Slice`); the string is data and never becomes code or a URL.",
+   "owner": "claudinator2000",
+   "review_by": "2027-06-18",
+   "rule": "obf-decode-into-call",
+   "where": "frontend/index.js:595"
+  },
+  {
+   "fingerprint": "2983fe7f8c38b72a",
+   "reason": "Bytes-to-string conversion of the bundled Buffer polyfill (`ucs2Slice`); the string is data and never becomes code or a URL.",
+   "owner": "claudinator2000",
+   "review_by": "2027-06-18",
+   "rule": "obf-decode-into-call",
+   "where": "frontend/index.js:617"
+  },
+  {
+   "fingerprint": "6671d1e5ea15df3a",
+   "reason": "Bytes-to-string conversion of the bundled Buffer polyfill (`ucs2Slice`); the string is data and never becomes code or a URL.",
+   "owner": "claudinator2000",
+   "review_by": "2027-06-18",
+   "rule": "obf-decode-into-call",
+   "where": "frontend/index.js:617"
+  },
+  {
+   "fingerprint": "39ddb054ea8b00e6",
+   "reason": "Base64 to `Uint8Array` helper for data; no code or URL is built from it.",
+   "owner": "claudinator2000",
+   "review_by": "2027-06-18",
+   "rule": "obf-decode-into-call",
+   "where": "frontend/index.js:13234"
+  },
+  {
+   "fingerprint": "53f83c09af278354",
+   "kind": "tolerated",
+   "reason": "`function-bind` polyfill: `Function(\"binder\", ...)` builds a wrapper whose only variable part is the parameter list `$0,$1,...` derived from the bound function's arity; fixed library code.",
+   "owner": "claudinator2000",
+   "review_by": "2027-06-18",
+   "rule": "obf-dynamic-code-exec",
+   "where": "frontend/index.js:13548"
+  },
+  {
+   "fingerprint": "d7fe91b13f2f5034",
+   "reason": "pako `buf2binstring`: bytes to a binary string for decompression; data only.",
+   "owner": "claudinator2000",
+   "review_by": "2027-06-18",
+   "rule": "obf-decode-into-call",
+   "where": "frontend/index.js:15227"
+  },
+  {
+   "fingerprint": "35be94a0b898d549",
+   "reason": "`.git/config` as an isomorphic-git error text, as a path read through the git library's fs abstraction in the browser frontend, and in the list of paths fetched from the assessed target over HTTP (`sdk.requests.send`); no local file is read. The backend touches only its own cache under `sdk.meta.path()` with hashed file names.",
+   "owner": "claudinator2000",
+   "review_by": "2027-06-18",
+   "rule": "threat-filesystem-read",
+   "where": "frontend/index.js:18595"
+  },
+  {
+   "fingerprint": "07f61b7d1642fb33",
+   "reason": "Checks the `DIRC` signature of a Git index file fetched from the assessed target; the four bytes are only compared with a constant.",
+   "owner": "claudinator2000",
+   "review_by": "2027-06-18",
+   "rule": "obf-decode-into-call",
+   "where": "frontend/index.js:20111"
+  },
+  {
+   "fingerprint": "49078f894868d7c4",
+   "reason": "Checks the `DIRC` signature of a Git index file fetched from the assessed target; the four bytes are only compared with a constant.",
+   "owner": "claudinator2000",
+   "review_by": "2027-06-18",
+   "rule": "obf-decode-into-call",
+   "where": "frontend/index.js:20111"
+  },
+  {
+   "fingerprint": "9035ae991ef081af",
+   "reason": "Checks the `DIRC` signature of a Git index file fetched from the assessed target; the four bytes are only compared with a constant.",
+   "owner": "claudinator2000",
+   "review_by": "2027-06-18",
+   "rule": "obf-decode-into-call",
+   "where": "frontend/index.js:20111"
+  },
+  {
+   "fingerprint": "a893d31da72685d3",
+   "reason": "Checks the `DIRC` signature of a Git index file fetched from the assessed target; the four bytes are only compared with a constant.",
+   "owner": "claudinator2000",
+   "review_by": "2027-06-18",
+   "rule": "obf-decode-into-call",
+   "where": "frontend/index.js:20111"
+  }
+ ]
+}
