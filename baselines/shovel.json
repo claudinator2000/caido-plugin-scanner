@@ -1,0 +1,12 @@
+{
+ "accepted": [
+  {
+   "fingerprint": "4ea89c793dc7a7bf",
+   "reason": "Base64 decode of the raw request/response from Caido's GraphQL API into a Uint8Array for TextDecoder; the text is truncated and rendered as plain text in a <pre>, never code, a URL or a function name.",
+   "owner": "claudinator2000",
+   "review_by": "2027-06-20",
+   "rule": "obf-decode-into-call",
+   "where": "frontend/index.js:28650"
+  }
+ ]
+}
