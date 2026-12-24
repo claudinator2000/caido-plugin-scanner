@@ -1,35 +1,35 @@
 {
  "accepted": [
   {
-   "fingerprint": "49bf89378f1cd242",
+   "fingerprint": "2c4ec88d49cacd1b",
    "reason": "Belarusian translations of the validation library zod (Cyrillic strings).",
    "owner": "claudinator2000",
-   "review_by": "2027-05-02",
+   "review_by": "2027-06-24",
    "rule": "threat-runtime-obfuscation",
-   "where": "backend/index.js:13139"
+   "where": "backend/index.js:13066"
   },
   {
-   "fingerprint": "59adc211095d5cec",
+   "fingerprint": "c71a3d59c5ca3758",
    "reason": "`base64ToUint8Array` helper of a shared library (byte-identical in 13 store plugins).",
    "owner": "claudinator2000",
-   "review_by": "2027-05-02",
+   "review_by": "2027-06-24",
    "rule": "threat-runtime-obfuscation-base64exec",
-   "where": "backend/index.js:8725"
+   "where": "backend/index.js:8652"
   },
   {
-   "fingerprint": "944b65bf2318c92b",
+   "fingerprint": "682e08226db1a0c3",
    "reason": "`base64ToUint8Array` helper of a shared library (byte-identical in 13 store plugins).",
    "owner": "claudinator2000",
-   "review_by": "2027-05-02",
+   "review_by": "2027-06-24",
    "rule": "obf-decode-into-call",
-   "where": "backend/index.js:8735"
+   "where": "backend/index.js:8655"
   },
   {
-   "fingerprint": "73c3298c09fd3b2a",
+   "fingerprint": "8bce7d067f6b2893",
    "kind": "tolerated",
    "reason": "ajv compiles the plugin's own JSON schemas into validator functions with new Function, the library's code generator.",
    "owner": "claudinator2000",
-   "review_by": "2027-05-05",
+   "review_by": "2027-06-24",
    "rule": "obf-dynamic-code-exec",
    "where": "backend/index.js:2941"
   }
